@@ -1,0 +1,16 @@
+SARAIVA & SIQUEIRA — SALÁRIO-MATERNIDADE
+
+Versão azul e branco, atualizada em 30/12/2026.
+WhatsApp e telefone: (82) 99105-3614.
+
+COMO ATUALIZAR SUA HOSPEDAGEM
+1. Extraia este ZIP.
+2. Envie index.html, styles.css, app.js, privacidade.html e favicon.svg para a mesma pasta na hospedagem, substituindo os anteriores.
+3. Envie também as pastas de imagens se desejar manter as cópias locais. Os links img src de José Saraiva e Mikaela Siqueira permanecem exatamente como enviados, no GitHub.
+4. Apague qualquer cópia antiga da foto da ex-integrante que ainda esteja na sua hospedagem.
+5. Recarregue a página com Ctrl+F5 ou limpe o cache da hospedagem, se houver.
+
+IMPORTANTE
+Atualize também app.js: ele monta os links de WhatsApp das opções de atendimento.
+Não há instalação de bibliotecas ou comando de build.
+As ferramentas de medição do Google Ads ainda precisam ser configuradas.
